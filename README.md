@@ -42,7 +42,7 @@ The embedded software is structured using a Finite State Machine (FSM) to ensure
 ### 1. STM32 (Embedded) Installation
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/Edge-AI-Autonomous-Defect-Detection.git
+   git clone https://github.com/enesuslu15/Edge-AI-Autonomous-Defect-Detection.git
    ```
 2. Open STM32CubeIDE and select `File -> Open Projects from File System`, then select the root directory of this project.
 3. Click the hammer icon (Build) to compile the code.
